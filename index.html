@@ -1,0 +1,280 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>The AI Productivity Stack — Session Card</title><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Barlow+Condensed:wght@300;400;600;700&display=swap" rel="stylesheet"><style>:root{--navy:#0D1B2A;--navy-mid:#152234;--navy-light:#1E3050;--navy-border:#2A4060;--gold:#C9A84C;--gold-dim:#8A6E2F;--gold-pale:rgba(201,168,76,0.08);--teal:#2E7D8C;--teal-light:#3A9EAF;--text:#D4E0EC;--text-dim:#7A96B0;--text-faint:#3D5570;--white:#F0F6FF;--red:#C04A3A;--green:#3A8C60}*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Barlow',sans-serif;background:var(--navy);color:var(--text);min-height:100vh;overflow-x:hidden}body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");opacity:0.4}header{position:relative;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:20px 32px;border-bottom:1px solid var(--navy-border);background:rgba(13,27,42,0.9);backdrop-filter:blur(8px)}.brand{font-family:'Barlow Condensed',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}.brand span{color:var(--text-dim);font-weight:300}.header-right{display:flex;align-items:center;gap:20px}.session-count{font-family:'Barlow Condensed',sans-serif;font-size:11px;letter-spacing:2px;color:var(--text-dim);text-transform:uppercase}.session-count strong{color:var(--gold);font-weight:600}main{position:relative;z-index:5;max-width:860px;margin:0 auto;padding:40px 24px 120px}.view{display:none}.view.active{display:block;animation:fadeIn .35s ease}@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}.eyebrow{font-family:'Barlow Condensed',sans-serif;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:10px}h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(48px,10vw,80px);line-height:0.95;color:var(--white);letter-spacing:2px}h1 em{color:var(--gold);font-style:normal}h2{font-family:'Bebas Neue',sans-serif;font-size:32px;letter-spacing:2px;color:var(--white);margin-bottom:6px}h3{font-family:'Barlow Condensed',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:12px}p{font-size:14px;line-height:1.7;color:var(--text-dim)}.card{background:var(--navy-mid);border:1px solid var(--navy-border);border-radius:4px;padding:24px;margin-bottom:12px}.card-gold{border-color:var(--gold-dim);background:linear-gradient(135deg,var(--navy-mid),rgba(201,168,76,0.04))}textarea,input[type=text]{width:100%;background:rgba(13,27,42,0.8);border:1px solid var(--navy-border);border-radius:3px;padding:14px 16px;font-family:'Barlow',sans-serif;font-size:15px;color:var(--white);outline:none;transition:border-color .2s;resize:none}textarea:focus,input[type=text]:focus{border-color:var(--gold)}textarea::placeholder,input::placeholder{color:var(--text-faint)}.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border:none;border-radius:3px;cursor:pointer;font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;transition:all .2s}.btn-gold{background:var(--gold);color:var(--navy)}.btn-gold:hover{background:#D4B460;transform:translateY(-1px);box-shadow:0 6px 20px rgba(201,168,76,.3)}.btn-outline{background:none;border:1px solid var(--navy-border);color:var(--text-dim)}.btn-outline:hover{border-color:var(--gold);color:var(--gold)}.btn-ghost{background:none;border:none;color:var(--text-dim);padding:8px 16px;font-size:12px}.btn-ghost:hover{color:var(--gold)}.btn-teal{background:var(--teal);color:var(--white)}.btn-teal:hover{background:var(--teal-light)}.home-hero{margin-bottom:48px;padding-top:16px}.hero-sub{font-size:16px;color:var(--text-dim);margin-top:16px;font-style:italic;font-weight:300;max-width:400px}.hero-rule{width:60px;height:2px;background:var(--gold);margin:20px 0}.principle-bar{background:var(--gold-pale);border:1px solid var(--gold-dim);border-radius:3px;padding:16px 20px;margin-bottom:32px;display:flex;align-items:center;gap:16px}.principle-icon{font-size:20px;flex-shrink:0}.principle-text{font-size:14px;color:var(--text);font-style:italic;line-height:1.5}.stage-pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}.stage-pill{font-family:'Barlow Condensed',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:5px 14px;border-radius:2px;font-weight:600;border:1px solid var(--navy-border);color:var(--text-dim)}.outcome-section{margin-bottom:40px}.outcome-label{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:2px;color:var(--white);margin-bottom:6px}.outcome-hint{font-size:12px;color:var(--text-faint);margin-bottom:12px}.outcome-input-wrap{position:relative}.outcome-input-wrap textarea{min-height:80px;font-size:16px;padding-right:100px}.char-count{position:absolute;bottom:10px;right:14px;font-size:11px;color:var(--text-faint);font-family:'Barlow Condensed',sans-serif}.check-prompt{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}.check-q{flex:1;min-width:140px;background:var(--navy-light);border:1px solid var(--navy-border);border-radius:3px;padding:10px 14px;cursor:pointer;font-family:'Barlow Condensed',sans-serif;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--text-dim);transition:all .2s;text-align:center}.check-q:hover{border-color:var(--teal-light);color:var(--teal-light)}.check-q.selected{border-color:var(--teal-light);color:var(--teal-light);background:rgba(58,158,175,0.1)}.workflow-header{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:32px;flex-wrap:wrap;gap:16px}.outcome-badge{background:var(--gold-pale);border:1px solid var(--gold-dim);border-radius:3px;padding:10px 16px;flex:1;font-size:14px;color:var(--white);line-height:1.5}.outcome-badge-label{font-family:'Barlow Condensed',sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:4px}.timer-block{background:var(--navy-mid);border:1px solid var(--navy-border);border-radius:3px;padding:12px 20px;text-align:center;min-width:140px}.timer-label{font-family:'Barlow Condensed',sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--text-faint);margin-bottom:4px}.timer-display{font-family:'Bebas Neue',sans-serif;font-size:32px;color:var(--gold);letter-spacing:3px;line-height:1}.timer-display.warning{color:var(--red);animation:pulse 1s infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}.timer-sub{font-size:10px;color:var(--text-faint);margin-top:2px}.steps-list{display:flex;flex-direction:column;gap:8px}.step-item{display:flex;align-items:stretch;gap:0;border:1px solid var(--navy-border);border-radius:4px;overflow:hidden;cursor:pointer;transition:all .25s;background:var(--navy-mid)}.step-item:hover:not(.active-step):not(.done-step){border-color:var(--navy-light);transform:translateX(2px)}.step-item.active-step{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold-dim),0 4px 20px rgba(201,168,76,.12)}.step-item.done-step{border-color:var(--teal);opacity:0.75}.step-item.locked-step{opacity:0.4;cursor:not-allowed}.step-num-col{width:56px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:var(--navy-light);font-family:'Bebas Neue',sans-serif;font-size:26px;color:var(--text-faint);letter-spacing:1px;transition:all .25s}.step-item.active-step .step-num-col{background:var(--gold);color:var(--navy)}.step-item.done-step .step-num-col{background:var(--teal);color:var(--white);font-size:18px}.step-body{flex:1;padding:14px 18px}.step-title-row{display:flex;align-items:center;gap:10px;margin-bottom:3px}.step-name{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:2px;color:var(--white)}.step-item.active-step .step-name{color:var(--gold)}.step-tag{font-family:'Barlow Condensed',sans-serif;font-size:9px;letter-spacing:2px;text-transform:uppercase;padding:2px 8px;border-radius:2px;font-weight:600}.tag-absorb{background:rgba(46,125,140,.2);color:var(--teal-light)}.tag-organize{background:rgba(100,90,160,.2);color:#9A8ED4}.tag-execute{background:rgba(201,168,76,.15);color:var(--gold)}.tag-ship{background:rgba(58,140,96,.2);color:#5EC48A}.step-desc{font-size:12px;color:var(--text-dim);line-height:1.5}.step-item.active-step .step-desc{color:var(--text)}.step-action{padding:14px 16px;display:flex;align-items:center}.step-detail{display:none;margin-top:8px;border:1px solid var(--gold-dim);border-radius:4px;background:linear-gradient(135deg,rgba(201,168,76,0.04),var(--navy-mid));padding:20px 24px;animation:fadeIn .25s ease}.step-detail.open{display:block}.detail-prompt{font-size:13px;color:var(--text-dim);margin-bottom:12px;font-style:italic;line-height:1.6}.detail-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.modal-overlay{display:none;position:fixed;inset:0;z-index:200;background:rgba(5,12,20,0.85);backdrop-filter:blur(4px);align-items:center;justify-content:center}.modal-overlay.open{display:flex}.modal{background:var(--navy-mid);border:1px solid var(--navy-border);border-radius:6px;padding:32px;max-width:480px;width:90%;animation:fadeIn .3s ease}.modal h2{margin-bottom:6px}.modal p{margin-bottom:20px}.modal-options{display:flex;flex-direction:column;gap:8px;margin-bottom:24px}.modal-opt{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:3px;border:1px solid var(--navy-border);cursor:pointer;transition:all .2s;background:var(--navy)}.modal-opt:hover{border-color:var(--teal-light)}.modal-opt.selected{border-color:var(--teal-light);background:rgba(58,158,175,.1)}.modal-opt-dot{width:10px;height:10px;border-radius:50%;border:2px solid var(--text-faint);flex-shrink:0;transition:all .2s}.modal-opt.selected .modal-opt-dot{border-color:var(--teal-light);background:var(--teal-light)}.modal-opt-text{font-size:14px;color:var(--text)}.circulation-alert{display:none;background:rgba(192,74,58,0.1);border:1px solid var(--red);border-radius:4px;padding:16px 20px;margin-bottom:16px}.circulation-alert.show{display:block;animation:fadeIn .3s ease}.alert-title{font-family:'Bebas Neue',sans-serif;font-size:20px;color:var(--red);letter-spacing:2px;margin-bottom:4px}.alert-body{font-size:13px;color:var(--text-dim);line-height:1.6}.ship-confirm{text-align:center;padding:40px 20px}.ship-icon{font-size:48px;margin-bottom:16px}.ship-confirm h1{font-size:56px;margin-bottom:8px}.ship-confirm p{max-width:400px;margin:0 auto 24px}.ship-log-entry{background:var(--navy-mid);border:1px solid var(--navy-border);border-radius:3px;padding:14px 18px;margin-bottom:8px;text-align:left;display:flex;align-items:center;gap:14px}.log-dot{width:8px;height:8px;border-radius:50%;background:var(--teal);flex-shrink:0}.log-body{flex:1}.log-outcome{font-size:14px;color:var(--white);line-height:1.4;margin-bottom:2px}.log-meta{font-size:11px;color:var(--text-faint);font-family:'Barlow Condensed',sans-serif;letter-spacing:1px}.log-empty{font-size:13px;color:var(--text-faint);text-align:center;padding:20px;font-style:italic}.workflow-progress{margin-bottom:24px}.wp-track{height:3px;background:var(--navy-border);border-radius:2px;overflow:hidden;margin-top:8px}.wp-fill{height:100%;background:linear-gradient(90deg,var(--teal),var(--gold));border-radius:2px;transition:width .5s ease}.wp-labels{display:flex;justify-content:space-between;margin-top:6px}.wp-label{font-family:'Barlow Condensed',sans-serif;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--text-faint)}.wp-label.active{color:var(--gold)}.log-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:28px}.stat-card{background:var(--navy-mid);border:1px solid var(--navy-border);border-radius:4px;padding:16px;text-align:center}.stat-num{font-family:'Bebas Neue',sans-serif;font-size:40px;color:var(--gold);line-height:1}.stat-label{font-family:'Barlow Condensed',sans-serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--text-faint);margin-top:4px}.bottom-bar{position:fixed;bottom:0;left:0;right:0;z-index:50;background:rgba(13,27,42,0.95);backdrop-filter:blur(8px);border-top:1px solid var(--navy-border);padding:12px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.bb-left{display:flex;align-items:center;gap:16px}.bb-right{display:flex;align-items:center;gap:8px}.nav-dot{width:8px;height:8px;border-radius:50%;background:var(--navy-border);cursor:pointer;transition:all .2s}.nav-dot.active{background:var(--gold)}.nav-dot.done{background:var(--teal)}::-webkit-scrollbar{width:4px}::-webkit-scrollbar-track{background:var(--navy)}::-webkit-scrollbar-thumb{background:var(--navy-border);border-radius:2px}@media (max-width:600px){header{padding:14px 16px}main{padding:24px 16px 100px}h1{font-size:48px}.log-stats{grid-template-columns:1fr 1fr}.bottom-bar{padding:10px 16px}}</style></head><body><header><div class="brand">The <span>AI Productivity</span> Stack <span>·</span> Turners Drop</div><div class="header-right"><div class="session-count">Sessions shipped: <strong id="headerShipCount">0</strong></div><button class="btn btn-ghost" onclick="showView('log')">Log ↗</button></div></header><main><div class="view active" id="view-home"><div class="home-hero"><div class="eyebrow">Session Launcher</div><h1>STOP<br><em>TOOL</em><br>HOPPING.</h1><div class="hero-rule"></div><p class="hero-sub">Start Shipping.</p></div><div class="principle-bar"><div class="principle-icon">◈</div><div class="principle-text">Productivity improves when stages are separated — not when tools are upgraded. Sequence determines flow. Flow determines output.</div></div><div class="stage-pills"><div class="stage-pill" style="border-color:var(--teal);color:var(--teal-light)">01 Define</div><div class="stage-pill" style="border-color:#5050A0;color:#9A8ED4">02 Absorb</div><div class="stage-pill" style="border-color:#5050A0;color:#9A8ED4">03 Organize</div><div class="stage-pill" style="border-color:var(--gold-dim);color:var(--gold)">04 Execute</div><div class="stage-pill" style="border-color:var(--green);color:#5EC48A">05 Ship</div></div><div class="outcome-section"><div class="outcome-label">What will exist when you stop?</div><div class="outcome-hint">Define your deliverable in one sentence before opening any system.</div><div class="outcome-input-wrap"><textarea id="outcomeInput" placeholder="e.g. A completed draft of Chapter 3, shareable with my editor." rows="3" oninput="updateCharCount(this)"></textarea><div class="char-count" id="charCount">0</div></div><div style="margin-top: 16px; margin-bottom: 8px;"><h3 style="margin-bottom:8px">Before you begin — which stage are you in?</h3><div class="check-prompt"><div class="check-q" onclick="selectStage(this,'absorb')">Absorbing</div><div class="check-q" onclick="selectStage(this,'organize')">Organizing</div><div class="check-q" onclick="selectStage(this,'execute')">Producing</div><div class="check-q" onclick="selectStage(this,'unclear')">Not sure yet</div></div></div><div id="stageHint" style="font-size:13px;color:var(--text-faint);min-height:18px;margin-bottom:16px;font-style:italic;transition:all .3s"></div></div><button class="btn btn-gold" onclick="startSession()" style="width:100%;justify-content:center;padding:16px;font-size:15px">
+Begin Session →
+</button><p style="font-size:11px;text-align:center;margin-top:10px;color:var(--text-faint)">48-hour timer starts now. No deliverable by then = you are circulating.</p></div><div class="view" id="view-workflow"><div class="workflow-header"><div class="outcome-badge"><div class="outcome-badge-label">Your Deliverable</div><div id="wf-outcome-text">—</div></div><div class="timer-block"><div class="timer-label">48hr boundary</div><div class="timer-display" id="timerDisplay">48:00:00</div><div class="timer-sub">hours remaining</div></div></div><div class="circulation-alert" id="circulationAlert"><div class="alert-title">⚠ You May Be Circulating</div><div class="alert-body">48 hours have passed without a shipped deliverable. This is not a failure — it is a signal. Return to the workflow: define the outcome again, end intake deliberately, finalize structure, execute, ship.</div></div><div class="workflow-progress"><h3>Progress</h3><div class="wp-track"><div class="wp-fill" id="wpFill" style="width:0%"></div></div><div class="wp-labels"><span class="wp-label" id="wpl-0">Define</span><span class="wp-label" id="wpl-1">Absorb</span><span class="wp-label" id="wpl-2">Organize</span><span class="wp-label" id="wpl-3">Execute</span><span class="wp-label" id="wpl-4">Ship</span></div></div><div class="steps-list" id="stepsList"></div><div style="margin-top: 28px; display:flex; gap:10px; flex-wrap:wrap"><button class="btn btn-ghost" onclick="openCheckin()">⟳ Stage Check-In</button><button class="btn btn-ghost" onclick="if(confirm('Abandon this session?')) resetAll()">✕ Abandon</button></div></div><div class="view" id="view-log"><div class="eyebrow">Shipping Log</div><h1>OUTPUT<br><em>RECORD</em></h1><div class="hero-rule"></div><p style="margin-bottom:32px">Consistency compounds quietly. Every shipped session is leverage.</p><div class="log-stats"><div class="stat-card"><div class="stat-num" id="statShipped">0</div><div class="stat-label">Sessions Shipped</div></div><div class="stat-card"><div class="stat-num" id="statDays">0</div><div class="stat-label">Days Active</div></div><div class="stat-card"><div class="stat-num" id="statStreak">0</div><div class="stat-label">Current Streak</div></div></div><h3>Shipped Deliverables</h3><div id="logList"></div><div style="margin-top:24px"><button class="btn btn-outline" onclick="showView('home')">← New Session</button></div></div></main><div class="bottom-bar"><div class="bb-left"><div class="nav-dot active" id="dot-home" onclick="showView('home')" title="Home"></div><div class="nav-dot" id="dot-workflow" onclick="if(sessionActive) showView('workflow')" title="Workflow"></div><div class="nav-dot" id="dot-log" onclick="showView('log')" title="Log"></div></div><div class="bb-right"><span style="font-size:11px;color:var(--text-faint);font-family:'Barlow Condensed',sans-serif;letter-spacing:1px;text-transform:uppercase" id="bbStage">No active session</span></div></div><div class="modal-overlay" id="checkinModal"><div class="modal"><div class="eyebrow">Mid-Session</div><h2>STAGE CHECK-IN</h2><p>Pause. Which stage are you actually in right now?</p><div class="modal-options"><div class="modal-opt" onclick="selectCheckin(this,'absorb')"><div class="modal-opt-dot"></div><div class="modal-opt-text">Absorbing — I am still gathering and condensing information</div></div><div class="modal-opt" onclick="selectCheckin(this,'organize')"><div class="modal-opt-dot"></div><div class="modal-opt-text">Organizing — I am grouping, ordering, and clarifying</div></div><div class="modal-opt" onclick="selectCheckin(this,'execute')"><div class="modal-opt-dot"></div><div class="modal-opt-text">Producing — I am writing, building, creating the deliverable</div></div><div class="modal-opt" onclick="selectCheckin(this,'cycling')"><div class="modal-opt-dot"></div><div class="modal-opt-text">Cycling — I am moving between stages without closing any</div></div></div><div id="checkinFeedback" style="font-size:13px;color:var(--text-dim);margin-bottom:20px;font-style:italic;min-height:36px;line-height:1.6"></div><div style="display:flex;gap:10px"><button class="btn btn-gold" onclick="closeCheckin()">Return to Session</button><button class="btn btn-ghost" onclick="closeCheckin()">Close</button></div></div></div><script>let state=JSON.parse(localStorage.getItem('aips_state')||'{}');
+if(!state.log)state.log=[];
+if(!state.session)state.session=null;
+let sessionActive=false;
+let timerInterval=null;
+let currentView='home';
+const STEPS=[
+{
+id: 'define',num: '01',name: 'DEFINE',tag: 'tag-absorb',tagLabel: 'Clarity',
+desc: 'Outcome locked. What will exist when you stop?',
+prompt: 'Your outcome is defined. This is your anchor. Return here any time scope begins to blur.',
+detail: 'If at any point the work feels unclear,return here. Re-read your outcome. The moment you cannot answer "what will exist when I stop?" in one sentence — stop and redefine.',
+action: 'Confirm&Begin Absorption'
+},
+{
+id: 'absorb',num: '02',name: 'ABSORB',tag: 'tag-absorb',tagLabel: 'Intake',
+desc: 'Summarize. Extract. Condense. Do not interpret deeply.',
+prompt: 'Gather raw material. Reduce volume. Stop when usable — not exhaustive.',
+detail: 'During absorption: do not refine language,do not draft sentences,do not reorganize. Ask only: What is here? When the material feels manageable,intake ends. If it never feels manageable,set a timer — absorption must close.',
+action: 'Intake Complete → Organize'
+},
+{
+id: 'organize',num: '03',name: 'ORGANIZE',tag: 'tag-organize',tagLabel: 'Structure',
+desc: 'Group themes. Determine order. Remove redundancy.',
+prompt: 'Arrange what matters. Clarify relationships. Do not draft yet.',
+detail: 'Structure answers: what matters,and in what order? If you begin writing full paragraphs here,you have collapsed stages. Finish organizing before producing. When the outline feels stable — stop. Do not draft yet.',
+action: 'Structure Finalized → Execute'
+},
+{
+id: 'execute',num: '04',name: 'EXECUTE',tag: 'tag-execute',tagLabel: 'Output',
+desc: 'Write. Build. Create. Move forward only.',
+prompt: 'Produce the deliverable. Do not reopen intake. Momentum matters more than refinement.',
+detail: 'Execution is forward motion — not exploration. Do not reopen intake unless a true gap appears. Revision is allowed. Regression is not. At 80% usability,prepare to ship. Completion creates leverage.',
+action: 'Ready to Ship →'
+},
+{
+id: 'ship',num: '05',name: 'SHIP',tag: 'tag-ship',tagLabel: 'Release',
+desc: 'Release at 80%. Polish later. Break the loop.',
+prompt: 'Work compounds when it leaves your hands.',
+detail: 'Shipping is not perfection — it is release. Without shipping,execution collapses back into structure. Loops reform quietly. Shipping breaks the loop. Polish later. Improve through iteration.',
+action: '✓ Mark as Shipped'
+}
+];
+let currentStep=0;
+let completedSteps=[];
+function save(){localStorage.setItem('aips_state',JSON.stringify(state));}
+function showView(id){
+document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+document.getElementById('view-'+id).classList.add('active');
+currentView=id;
+['home','workflow','log'].forEach(v=>{
+const dot=document.getElementById('dot-'+v);
+if(dot)dot.classList.toggle('active',v===id);
+});
+if(id==='log')renderLog();
+}
+function updateCharCount(el){
+document.getElementById('charCount').textContent=el.value.length;
+}
+function selectStage(el,stage){
+document.querySelectorAll('.check-q').forEach(q=>q.classList.remove('selected'));
+el.classList.add('selected');
+const hints={
+absorb: 'Good. Start there. Intake ends when material becomes usable — not perfect.',
+organize: 'Jump straight to Step 3. Skip re-absorbing unless a true gap appears.',
+execute: 'You are in Step 4. Define your outcome,then produce without reopening earlier stages.',
+unclear: 'Clarify the stage before opening any system. Unclear stage=unclear output.'
+};
+document.getElementById('stageHint').textContent=hints[stage]||'';
+}
+function startSession(){
+const outcome=document.getElementById('outcomeInput').value.trim();
+if(!outcome){
+document.getElementById('outcomeInput').style.borderColor='var(--red)';
+document.getElementById('outcomeInput').placeholder='Define your deliverable before starting.';
+return;
+}
+document.getElementById('outcomeInput').style.borderColor='';
+state.session={
+outcome,
+startTime: Date.now(),
+step: 0,
+completed:[]
+};
+save();
+sessionActive=true;
+currentStep=0;
+completedSteps=[];
+buildWorkflow();
+startTimer();
+showView('workflow');
+document.getElementById('bbStage').textContent='Step 1 — Define';
+}
+function buildWorkflow(){
+const s=state.session;
+document.getElementById('wf-outcome-text').textContent=s.outcome;
+currentStep=s.step||0;
+completedSteps=s.completed||[];
+renderSteps();
+updateProgress();
+}
+function renderSteps(){
+const list=document.getElementById('stepsList');
+list.innerHTML='';
+STEPS.forEach((step,i)=>{
+const isDone=completedSteps.includes(i);
+const isActive=i===currentStep&&!isDone;
+const isLocked=i>currentStep&&!isDone;
+const item=document.createElement('div');
+item.className='step-item'+(isActive?' active-step':'')+(isDone?' done-step':'')+(isLocked?' locked-step':'');
+item.id='step-'+i;
+if(!isLocked)item.onclick=()=>toggleDetail(i);
+item.innerHTML=`
+<div class="step-num-col">${isDone ? '✓' : step.num}</div><div class="step-body"><div class="step-title-row"><div class="step-name">${step.name}</div><div class="step-tag ${step.tag}">${step.tagLabel}</div></div><div class="step-desc">${step.desc}</div></div>`;
+list.appendChild(item);
+const detail=document.createElement('div');
+detail.className='step-detail'+(isActive ? ' open' : '');
+detail.id='detail-'+i;
+detail.innerHTML=`
+<div class="detail-prompt">${step.detail}</div><div id="step-note-wrap-${i}" style="margin-bottom:12px"><textarea placeholder="Add a note for this stage..." rows="2" style="font-size:13px"
+oninput="saveStepNote(${i},this.value)">${(state.session&&state.session.notes&&state.session.notes[i])||''}</textarea></div><div class="detail-actions">
+${!isDone ? `<button class="btn btn-gold" onclick="completeStep(${i})">${step.action}</button>` : '<span style="color:var(--teal);font-family:\'Barlow Condensed\',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase">✓ Stage Complete</span>'}
+</div>`;
+list.appendChild(detail);
+});
+updateBbStage();
+}
+function toggleDetail(i){
+const d=document.getElementById('detail-'+i);
+if(!d)return;
+const isOpen=d.classList.contains('open');
+document.querySelectorAll('.step-detail').forEach(dd=>dd.classList.remove('open'));
+if(!isOpen)d.classList.add('open');
+}
+function saveStepNote(i,val){
+if(!state.session.notes)state.session.notes={};
+state.session.notes[i]=val;
+save();
+}
+function completeStep(i){
+if(i===4){shipSession();return;}
+if(!completedSteps.includes(i))completedSteps.push(i);
+currentStep=i+1;
+state.session.step=currentStep;
+state.session.completed=completedSteps;
+save();
+renderSteps();
+updateProgress();
+setTimeout(()=>{
+const next=document.getElementById('step-'+currentStep);
+if(next)next.scrollIntoView({behavior:'smooth',block:'center'});
+toggleDetail(currentStep);
+},200);
+}
+function updateProgress(){
+const pct=(completedSteps.length/5)*100;
+document.getElementById('wpFill').style.width=pct+'%';
+for(let i=0;i<5;i++){
+const el=document.getElementById('wpl-'+i);
+if(el)el.classList.toggle('active',i===currentStep);
+}
+}
+function updateBbStage(){
+const labels=['Step 1 — Define','Step 2 — Absorb','Step 3 — Organize','Step 4 — Execute','Step 5 — Ship'];
+document.getElementById('bbStage').textContent=sessionActive ?(labels[currentStep]||'Complete'): 'No active session';
+document.getElementById('dot-workflow').classList.toggle('done',sessionActive);
+}
+function startTimer(){
+if(timerInterval)clearInterval(timerInterval);
+timerInterval=setInterval(()=>{
+if(!state.session)return;
+const elapsed=Date.now()-state.session.startTime;
+const limit=48*60*60*1000;
+const remaining=Math.max(0,limit-elapsed);
+const h=Math.floor(remaining/3600000);
+const m=Math.floor((remaining % 3600000)/60000);
+const s=Math.floor((remaining % 60000)/1000);
+const display=document.getElementById('timerDisplay');
+if(display){
+display.textContent=`${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+display.classList.toggle('warning',h<=6);
+}
+const alert=document.getElementById('circulationAlert');
+if(alert)alert.classList.toggle('show',remaining===0);
+},1000);
+}
+function shipSession(){
+const entry={
+outcome: state.session.outcome,
+date: new Date().toISOString(),
+duration: Date.now()-state.session.startTime
+};
+state.log.unshift(entry);
+state.session=null;
+sessionActive=false;
+if(timerInterval)clearInterval(timerInterval);
+save();
+showView('log');
+renderLog();
+document.getElementById('bbStage').textContent='No active session';
+document.getElementById('dot-workflow').classList.remove('done');
+}
+function resetAll(){
+state.session=null;
+sessionActive=false;
+if(timerInterval)clearInterval(timerInterval);
+currentStep=0;
+completedSteps=[];
+save();
+document.getElementById('outcomeInput').value='';
+document.getElementById('charCount').textContent='0';
+document.getElementById('bbStage').textContent='No active session';
+document.getElementById('dot-workflow').classList.remove('done');
+showView('home');
+}
+function openCheckin(){
+document.getElementById('checkinModal').classList.add('open');
+}
+function closeCheckin(){
+document.getElementById('checkinModal').classList.remove('open');
+document.querySelectorAll('.modal-opt').forEach(o=>o.classList.remove('selected'));
+document.getElementById('checkinFeedback').textContent='';
+}
+function selectCheckin(el,stage){
+document.querySelectorAll('.modal-opt').forEach(o=>o.classList.remove('selected'));
+el.classList.add('selected');
+const feedback={
+absorb: 'Good — stay in intake. Do not drift into organizing or drafting. When material feels usable,close this stage deliberately.',
+organize: 'Stay in structure. Group,order,clarify — do not draft full paragraphs. When the outline is stable,move to execution.',
+execute: 'Good. Move forward only. Revision is allowed. Regression is not. Ship at 80%.',
+cycling: 'This is the signal. Pause. Define where one stage ends and the next begins. Close intake. Finalize structure. Begin execution.'
+};
+document.getElementById('checkinFeedback').textContent=feedback[stage]||'';
+}
+function renderLog(){
+const list=document.getElementById('logList');
+const shipped=state.log.length;
+document.getElementById('statShipped').textContent=shipped;
+document.getElementById('headerShipCount').textContent=shipped;
+const dates=new Set(state.log.map(e=>e.date.slice(0,10)));
+document.getElementById('statDays').textContent=dates.size;
+let streak=0;
+const today=new Date().toISOString().slice(0,10);
+let check=new Date();
+while(true){
+const d=check.toISOString().slice(0,10);
+if(dates.has(d)){streak++;check.setDate(check.getDate()-1);}
+else break;
+}
+document.getElementById('statStreak').textContent=streak;
+if(state.log.length===0){
+list.innerHTML='<div class="log-empty">No sessions shipped yet. Complete a session to see it here.</div>';
+return;
+}
+list.innerHTML='';
+state.log.forEach(entry=>{
+const d=new Date(entry.date);
+const dur=entry.duration ? Math.round(entry.duration/3600000)+'h' : '—';
+const dateStr=d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+const div=document.createElement('div');
+div.className='ship-log-entry';
+div.innerHTML=`<div class="log-dot"></div><div class="log-body"><div class="log-outcome">${entry.outcome}</div><div class="log-meta">Shipped ${dateStr}· Session duration ~${dur}</div></div>`;
+list.appendChild(div);
+});
+}
+function restoreSession(){
+if(state.session){
+sessionActive=true;
+currentStep=state.session.step||0;
+completedSteps=state.session.completed||[];
+buildWorkflow();
+startTimer();
+document.getElementById('dot-workflow').classList.add('done');
+updateBbStage();
+}
+}
+renderLog();
+restoreSession();</script></body></html>
